@@ -73,7 +73,8 @@
     "team_title": "Core team",
     "team": "Team",
     "team_page_title": "The *team*",
-    "meet_team": "Meet the team"
+    "meet_team": "Meet the team",
+    "read_bio": "Read bio"
   },
   "de": {
     "work": "Arbeiten",
@@ -149,6 +150,7 @@
     "team_title": "Kernteam",
     "team": "Team",
     "team_page_title": "Das *Team*",
-    "meet_team": "Lernt das Team kennen"
+    "meet_team": "Lernt das Team kennen",
+    "read_bio": "Bio lesen"
   }
 }

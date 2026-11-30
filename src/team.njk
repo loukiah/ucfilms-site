@@ -32,6 +32,7 @@ eleventyComputed:
           {%- if m.photo %}<img class="person-photo" src="{{ m.photo }}" alt="{{ m.name }}" loading="lazy">{% endif %}
           <span class="person-name">{{ m.name }}</span>
           <span class="person-role">{{ m | t("role", lang) }}</span>
+          {%- if bio %}<span class="person-more">{{ L.read_bio }}</span>{% endif %}
         {%- if bio %}</button>{% else %}</div>{% endif %}
       </li>
       {%- endfor %}
