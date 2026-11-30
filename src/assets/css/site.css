@@ -604,3 +604,12 @@ button.person-card:hover .person-more { color: var(--paper); }
 }
 .bts-about { padding-top: 72px; }
 @media (max-width: 720px) { .bts-about { padding-top: 48px; } }
+
+/* Phones: strip is still, swipe sideways instead of auto-scroll */
+@media (max-width: 720px) {
+  .bts { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .bts::-webkit-scrollbar { display: none; }
+  .bts-track { animation: none !important; padding: 0 20px; gap: 12px; }
+  .bts-track img { scroll-snap-align: center; }
+  .bts-track img[aria-hidden="true"] { display: none; }
+}
