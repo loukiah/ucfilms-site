@@ -137,18 +137,36 @@
       });
       v.addEventListener("ended", function () { v.currentTime = start; v.play().catch(function () {}); });
     }
+    // iOS Safari only autoplays when muted is set as a property, not just the attribute
+    v.muted = true; v.defaultMuted = true; v.playsInline = true;
+    v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("webkit-playsinline", "");
+    v.addEventListener("loadeddata", function () { if (v.dataset.wanted) tryPlay(v); });
     v.src = v.dataset.loop;
     v.load();
   }
+  function tryPlay(v) {
+    v.dataset.wanted = "1";
+    var p = v.play(); if (p && p.catch) p.catch(function () { v.dataset.blocked = "1"; });
+  }
+  /* If the phone blocked autoplay (e.g. Low Power Mode), start the visible clips on the first touch */
+  function unblock() {
+    loops.forEach(function (v) {
+      if (v.dataset.wanted && v.paused) tryPlay(v);
+    });
+  }
+  ["touchstart", "touchend", "click", "scroll"].forEach(function (ev) {
+    window.addEventListener(ev, unblock, { passive: true, once: false });
+  });
   if (!reduceMotion && !saveData && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         var v = en.target;
         if (en.isIntersecting) {
           prepare(v);
-          var p = v.play(); if (p && p.catch) p.catch(function () {});
-        } else if (!v.paused) {
-          v.pause();
+          tryPlay(v);
+        } else {
+          delete v.dataset.wanted;
+          if (!v.paused) v.pause();
         }
       });
     }, { rootMargin: "200px 0px", threshold: 0.15 });
