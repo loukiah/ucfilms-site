@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Benjamin Osberghaus",
+    "craft_en": "Cinematography",
+    "craft_de": "Kamera",
+    "link": ""
+  },
+  {
+    "name": "Janis Brod",
+    "craft_en": "Cinematography",
+    "craft_de": "Kamera",
+    "link": ""
+  },
+  {
+    "name": "Illia Bluekach",
+    "craft_en": "Cinematography",
+    "craft_de": "Kamera",
+    "link": ""
+  },
+  {
+    "name": "Natascha Cartolaro",
+    "craft_en": "Editing",
+    "craft_de": "Schnitt",
+    "link": ""
+  },
+  {
+    "name": "Vanya Kholodnikov",
+    "craft_en": "Editing",
+    "craft_de": "Schnitt",
+    "link": ""
+  },
+  {
+    "name": "Dmitri Grigorev",
+    "craft_en": "Colour",
+    "craft_de": "Color Grading",
+    "link": ""
+  },
+  {
+    "name": "Kyle Steven Gollob",
+    "craft_en": "Sound design",
+    "craft_de": "Sounddesign",
+    "link": ""
+  },
+  {
+    "name": "Hannah Gernhardt",
+    "craft_en": "Production design",
+    "craft_de": "Szenenbild",
+    "link": ""
+  },
+  {
+    "name": "Valentino Rentz",
+    "craft_en": "VFX",
+    "craft_de": "VFX",
+    "link": ""
+  }
+]

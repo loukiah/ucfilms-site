@@ -30,8 +30,9 @@ eleventyComputed:
   </div>
 </section>
 
-<section class="team" aria-label="Team">
+<section class="team" aria-labelledby="team-title">
   <div class="wrap">
+    <h2 class="team-title" id="team-title">{{ L.team_title }}</h2>
     <ul class="team-list{% if not team[0].photo and not team[1].photo %} no-photos{% endif %}" role="list">
       {%- for m in team %}
       {%- set bio = m | t("bio", lang) %}
@@ -60,6 +61,23 @@ eleventyComputed:
   </div>
 </section>
 
-
+{%- if crew and crew.length %}
+<section class="crew" aria-labelledby="crew-title">
+  <div class="wrap">
+    <h2 class="crew-title" id="crew-title">{{ L.crew_title }}</h2>
+    <p class="crew-lead">{{ L.crew_lead }}</p>
+    <dl class="crew-list">
+      {%- for craft, people in crew | groupby("craft_" + lang) %}
+      <div class="crew-row">
+        <dt class="crew-craft">{{ craft }}</dt>
+        <dd class="crew-names">
+          {%- for c in people %}<span class="crew-name">{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</span>{% endfor %}
+        </dd>
+      </div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+{%- endif %}
 
 {{ sayHello(L, routes, lang) }}

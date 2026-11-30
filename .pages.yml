@@ -268,6 +268,27 @@ content:
         label: Short bio (German)
         type: text
 
+  - name: crew
+    label: Crew (About page)
+    type: file
+    path: src/_data/crew.json
+    format: json
+    list: true
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: craft_en
+        label: Craft (English)
+        type: string
+        description: e.g. Cinematographer, Editor, Colourist, Sound design
+      - name: craft_de
+        label: Craft (German)
+        type: string
+      - name: link
+        label: Website or Instagram (optional)
+        type: string
+
   - name: privacy-en
     label: Privacy policy (English)
     type: file
