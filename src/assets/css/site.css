@@ -613,3 +613,10 @@ button.person-card:hover .person-more { color: var(--paper); }
   .bts-track img { scroll-snap-align: center; }
   .bts-track img[aria-hidden="true"] { display: none; }
 }
+
+/* Bios open directly under the tapped person's row */
+.team-list > li.bio { grid-column: 1 / -1; list-style: none; margin: 4px 0 12px; }
+.team-list > li.bio[hidden] { display: none; }
+.team--page .team-list > li.bio { max-width: 680px; }
+.team-list > li.bio p { font-size: 19px; line-height: 1.55; color: #e2ded5; }
+@media (max-width: 720px) { .team-list > li.bio p { font-size: 17px; } }

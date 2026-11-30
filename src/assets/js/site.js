@@ -256,7 +256,22 @@
       if (!open) {
         btn.setAttribute("aria-expanded", "true");
         var panel = document.getElementById(btn.getAttribute("aria-controls"));
-        if (panel) panel.hidden = false;
+        if (panel) {
+          /* Place the bio directly under the row of the person that was tapped */
+          var li = btn.closest("li");
+          if (teamList && li) {
+            var items = [].slice.call(teamList.querySelectorAll(":scope > li.person"));
+            var top = li.offsetTop, last = li;
+            items.forEach(function (it) { if (Math.abs(it.offsetTop - top) < 4) last = it; });
+            last.insertAdjacentElement("afterend", panel);
+          }
+          panel.hidden = false;
+          var r = panel.getBoundingClientRect();
+          if (r.bottom > window.innerHeight) {
+            var y = window.scrollY + li.getBoundingClientRect().top - 90;
+            window.scrollTo({ top: y, behavior: reduceMotion ? "auto" : "smooth" });
+          }
+        }
       }
       if (teamList) teamList.classList.toggle("is-open", !open);
     });
