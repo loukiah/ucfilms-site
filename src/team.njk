@@ -1,0 +1,70 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: lang
+langs: ["en", "de"]
+layout: base.njk
+permalink: "{{ routes.team[lang] }}"
+eleventyComputed:
+  pageKind: team
+  pageTitle: "{{ i18n[lang].team }}"
+  selfUrl: "{{ routes.team[lang] }}"
+  enUrl: "{{ routes.team.en }}"
+  deUrl: "{{ routes.team.de }}"
+---
+{%- from "macros.njk" import sayHello, wavePath -%}
+{%- set L = i18n[lang] -%}
+<section class="team-page wrap">
+  <h1 class="work-title">{{ L.team_page_title | accent | safe }}</h1>
+</section>
+<section class="team team--page" aria-label="{{ L.team }}">
+  <div class="wrap">
+    <ul class="team-list{% if not team[0].photo and not team[1].photo %} no-photos{% endif %}" role="list">
+      {%- for m in team %}
+      {%- set bio = m | t("bio", lang) %}
+      <li class="person">
+        {%- if bio %}
+        <button type="button" class="person-card" aria-expanded="false" aria-controls="bio-{{ loop.index }}" data-person>
+        {%- else %}
+        <div class="person-card">
+        {%- endif %}
+          {%- if m.photo %}<img class="person-photo" src="{{ m.photo }}" alt="{{ m.name }}" loading="lazy">{% endif %}
+          <span class="person-name">{{ m.name }}</span>
+          <span class="person-role">{{ m | t("role", lang) }}</span>
+        {%- if bio %}</button>{% else %}</div>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- for m in team %}
+    {%- set bio = m | t("bio", lang) %}
+    {%- if bio %}
+    <div class="bio" id="bio-{{ loop.index }}" hidden>
+      <div class="bio-wave" aria-hidden="true"><svg viewBox="0 0 2880 80" preserveAspectRatio="none" fill="none"><path d="{{ wavePath() }}" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg></div>
+      <p>{{ bio }}</p>
+    </div>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</section>
+
+{%- if crew and crew.length %}
+<section class="crew" aria-labelledby="crew-title">
+  <div class="wrap">
+    <h2 class="crew-title" id="crew-title">{{ L.crew_title }}</h2>
+    <p class="crew-lead">{{ L.crew_lead }}</p>
+    <dl class="crew-list">
+      {%- for craft, people in crew | groupby("craft_" + lang) %}
+      <div class="crew-row">
+        <dt class="crew-craft">{{ craft }}</dt>
+        <dd class="crew-names">
+          {%- for c in people %}<span class="crew-name">{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</span>{% endfor %}
+        </dd>
+      </div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+{%- endif %}
+
+{{ sayHello(L, routes, lang, site.email) }}

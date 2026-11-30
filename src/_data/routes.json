@@ -22,5 +22,9 @@
   "contact": {
     "en": "/contact/",
     "de": "/de/kontakt/"
+  },
+  "team": {
+    "en": "/team/",
+    "de": "/de/team/"
   }
 }

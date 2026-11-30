@@ -522,3 +522,31 @@ button.person-card { cursor: pointer; }
 
 .team-title { font-family: var(--serif); font-weight: 350; font-variation-settings: var(--soft); font-size: clamp(26px, 2.4vw, 34px); line-height: 1.15; margin: 0 0 40px; }
 @media (max-width: 720px) { .team-title { margin-bottom: 28px; } }
+
+/* Team page */
+.team-page { padding-top: 64px; padding-bottom: 8px; }
+.team--page { background: transparent; border-top: 0; padding-top: 32px; padding-bottom: 72px; }
+.page-team .crew { background: transparent; }
+.page-team .crew .wrap { padding-top: 64px; }
+.page-team .crew-title, .page-team .crew-lead { text-align: left; margin-left: 0; margin-right: 0; }
+.page-team .crew-list { margin: 0; max-width: 760px; }
+.page-team .crew-row { grid-template-columns: 220px 1fr; gap: 24px; }
+.page-team .crew-craft { text-align: left; }
+@media (max-width: 720px) {
+  .team-page { padding-top: 28px; }
+  .page-team .crew-row { grid-template-columns: 1fr; gap: 2px; text-align: left; }
+  .page-team .crew-craft { text-align: left; }
+}
+/* About: link to the team page, BTS strip spacing */
+.meet-team { margin-top: 28px; }
+.bts-about { padding: 8px 0 96px; }
+.team-page .work-title { text-align: left; margin-bottom: 0; }
+
+/* Closing contact block: headline + email, no button */
+.hello-link { display: flex; flex-direction: column; align-items: center; gap: 28px; color: inherit; text-decoration: none; }
+.hello-mail { font-family: var(--serif); font-weight: 300; font-variation-settings: var(--soft); font-size: clamp(26px, 2.6vw, 38px); color: var(--accent); border-bottom: 1px solid currentColor; padding-bottom: 4px; transition: color .2s; }
+.hello-link:hover .hello-mail, .hello-link:focus-visible .hello-mail { color: var(--paper); }
+@media (max-width: 720px) { .hello-link { gap: 20px; } .hello-mail { font-size: 24px; } }
+.hello-link .accent { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; transition: color .2s; }
+.hello-link:hover .accent, .hello-link:focus-visible .accent { color: var(--paper); }
+.team--page { padding-top: 48px; }
