@@ -584,3 +584,21 @@ button.person-card { cursor: pointer; }
 }
 .person-more { margin-top: 6px; font-size: 15px; color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 button.person-card:hover .person-more { color: var(--paper); }
+.bts-track img { border-radius: 14px; }
+
+/* Team page v3: back to one left edge, keep smaller portraits */
+.team-page .work-title { text-align: left; }
+.team--page .team-list { display: grid; grid-template-columns: repeat(3, 220px); justify-content: start; gap: 40px 28px; }
+.team--page .team-list > li { width: auto; }
+.team--page .person-card { text-align: left; align-items: flex-start; }
+.team--page .bio { margin-left: 0; text-align: left; }
+.page-team .crew .wrap { padding-top: 56px; }
+.page-team .crew-title, .page-team .crew-lead { text-align: left; margin-left: 0; margin-right: 0; }
+.page-team .crew-list { margin: 0; max-width: 720px; }
+.page-team .crew-row { grid-template-columns: 220px 1fr; gap: 28px; }
+.page-team .crew-craft { text-align: left; }
+@media (max-width: 720px) {
+  .team--page .team-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .page-team .crew-row { grid-template-columns: 1fr; gap: 2px; text-align: left; }
+  .page-team .crew-craft { text-align: left; }
+}
