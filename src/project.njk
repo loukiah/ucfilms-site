@@ -57,7 +57,7 @@ eleventyComputed:
     <div class="story prose" id="story" hidden>
       {{ story | rich | safe }}
       {%- if credits %}<p class="credits">{{ credits }}</p>{% endif %}
-      {%- if p.client_website %}<p class="credits"><a href="{{ p.client_website }}" rel="noopener">{{ L.client_site }} →</a></p>{% endif %}
+      {%- if p.client_website %}<p class="credits"><a href="{{ p.client_website }}" rel="noopener">{{ L.client_site }}</a></p>{% endif %}
     </div>
     {%- endif %}
   </div>
@@ -92,7 +92,7 @@ eleventyComputed:
   <nav class="next wrap" aria-label="{{ L.next }}">
     <a class="next-link" href="{{ routes.work[lang] }}{{ entry.nextSlug }}/">
       <span class="next-label">{{ L.next }}</span>
-      <span class="next-name">{{ entry.next.client }} <em class="accent">→</em></span>
+      <span class="next-name">{{ entry.next.client }}</span>
     </a>
   </nav>
   {%- endif %}
