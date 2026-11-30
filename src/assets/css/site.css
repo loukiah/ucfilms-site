@@ -602,3 +602,5 @@ button.person-card:hover .person-more { color: var(--paper); }
   .page-team .crew-row { grid-template-columns: 1fr; gap: 2px; text-align: left; }
   .page-team .crew-craft { text-align: left; }
 }
+.bts-about { padding-top: 72px; }
+@media (max-width: 720px) { .bts-about { padding-top: 48px; } }

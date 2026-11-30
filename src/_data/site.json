@@ -86,5 +86,26 @@
   "seo_description_en": "undercurrent films is a Berlin-based production company making brand films, content and campaigns - from the first idea to the final cut.",
   "seo_description_de": "undercurrent films ist eine Filmproduktion aus Berlin für Markenfilme, Content und Kampagnen - von der ersten Idee bis zum letzten Schnitt.",
   "url": "https://ucfilms.de",
-  "name": "undercurrent films"
+  "name": "undercurrent films",
+  "bts": [
+    "/media/bts/set-gym.jpg",
+    "/media/bts/set-cafe-1.jpg",
+    "/media/bts/val-light.jpg",
+    "/media/bts/loc-hegra.jpg",
+    "/media/bts/set-monitor.jpg",
+    "/media/bts/rr-window.jpg",
+    "/media/bts/val-wide.jpg",
+    "/media/bts/set-slate.jpg",
+    "/media/bts/set-ifa-review.jpg",
+    "/media/bts/set-cliffs.jpg",
+    "/media/bts/val-stool.jpg",
+    "/media/bts/bho-team.jpg",
+    "/media/bts/set-gear.jpg",
+    "/media/bts/rr-easyrig.jpg",
+    "/media/bts/loc-faroe.jpg",
+    "/media/bts/val-steadicam.jpg",
+    "/media/bts/set-cafe-2.jpg",
+    "/media/bts/set-ifa-edit.jpg",
+    "/media/bts/set-camera.jpg"
+  ]
 }
