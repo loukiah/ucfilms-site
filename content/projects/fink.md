@@ -1,7 +1,7 @@
 ---
 client: Fink
-title: "Two music videos"
-title_de: "Zwei Musikvideos"
+title: "The City Is Coming to Erase It All"
+title_de: "The City Is Coming to Erase It All"
 slug: fink
 order: 2
 home: false
@@ -19,16 +19,17 @@ story_de: >-
 credits_en: "Artist: Fink · Director: Loukia Hadjiyianni · Director of photography: Benjamin Osberghaus · Editing: Loukia Hadjiyianni and Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Production: undercurrent"
 credits_de: "Künstler: Fink · Regie: Loukia Hadjiyianni · Kamera: Benjamin Osberghaus · Schnitt: Loukia Hadjiyianni und Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Produktion: undercurrent"
 film: https://youtu.be/YLermn1Fav8
+film_title: Wishing for Blue Sky
 film_format: horizontal
 loop: /media/fink-loop.mp4
 loop_link: ""
 loop_start: 0
 poster: /media/fink-poster.jpg
 more_films:
-  - link: https://youtu.be/90-RD0mZmok
+  - title: Memorise Your Senses
+    link: https://youtu.be/90-RD0mZmok
     poster: /media/fink-memorise-poster.jpg
 reels: []
-photos:
-  - /media/fink-photo-1.jpg
+photos: []
 client_website: ""
 ---

@@ -73,12 +73,19 @@ content:
         label: Full film link
         type: string
         description: Paste a YouTube, Vimeo or Bunny Stream link. It plays when someone clicks the play button.
+      - name: film_title
+        label: Film title (optional)
+        type: string
+        description: Only needed when a project has more than one film, e.g. the song title. Shown under the film.
       - name: more_films
         label: More full films (optional)
         type: object
         list: true
         description: Extra films shown under the main one, each with a play button.
         fields:
+          - name: title
+            label: Film title
+            type: string
           - name: link
             label: Film link (YouTube, Vimeo or Bunny)
             type: string

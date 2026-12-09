@@ -19,6 +19,7 @@ eleventyComputed:
 {%- set p = entry.project -%}
 {%- set L = i18n[lang] -%}
 {%- set film = p.film | embed -%}
+{%- set multi = p.more_films and p.more_films.length %}
 {%- set story = p | t("story", lang) -%}
 {%- set credits = p | t("credits", lang) -%}
 <article class="project">
@@ -35,16 +36,20 @@ eleventyComputed:
       </button>
       {%- endif %}
     </div>
+    {%- if multi and p.film_title %}<p class="film-caption"><span class="film-num">01</span> {{ p.film_title }}</p>{% endif %}
   </div>
 
   {%- if p.more_films and p.more_films.length %}
   <div class="wrap more-films">
     {%- for mf in p.more_films %}{% set e = mf.link | embed %}{% if e %}
+    <div class="more-film">
     <div class="film" data-film data-embed="{{ e.src }}" data-kind="{{ e.kind }}">
       {%- if mf.poster %}<img class="film-media" src="{{ mf.poster }}" alt="" loading="lazy">{% endif %}
       <button type="button" class="film-play" data-play aria-label="{{ L.play_film }}: {{ p.client }} {{ loop.index + 1 }}">
         <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>
       </button>
+    </div>
+    {%- if mf.title %}<p class="film-caption"><span class="film-num">0{{ loop.index + 1 }}</span> {{ mf.title }}</p>{% endif %}
     </div>
     {%- endif %}{% endfor %}
   </div>

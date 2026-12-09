@@ -624,3 +624,8 @@ button.person-card:hover .person-more { color: var(--paper); }
 /* Extra films on a project page (e.g. Fink): full width like the main film */
 .more-films { grid-template-columns: minmax(0, 1fr); }
 .more-films .film { width: 100%; }
+
+/* Captions under each film when a project has more than one */
+.film-caption { max-width: 960px; margin: 14px auto 0; font-family: var(--serif, serif); font-size: 19px; color: var(--paper); }
+.film-num { font-family: var(--sans, sans-serif); font-size: 12px; letter-spacing: .08em; color: var(--muted); margin-right: 8px; vertical-align: 2px; }
+.more-films { margin-top: 56px; gap: 56px; }
