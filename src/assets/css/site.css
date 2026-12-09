@@ -620,3 +620,7 @@ button.person-card:hover .person-more { color: var(--paper); }
 .team--page .team-list > li.bio { max-width: 680px; }
 .team-list > li.bio p { font-size: 19px; line-height: 1.55; color: #e2ded5; }
 @media (max-width: 720px) { .team-list > li.bio p { font-size: 17px; } }
+
+/* Extra films on a project page (e.g. Fink): full width like the main film */
+.more-films { grid-template-columns: minmax(0, 1fr); }
+.more-films .film { width: 100%; }
