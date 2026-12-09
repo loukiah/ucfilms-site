@@ -4,7 +4,6 @@ title: A Director’s Journey
 title_de: Ein treuer Begleiter
 slug: valerion-a-directors-journey
 order: 9
-work_order: 5
 tile_focus: "50% 38%"
 home: true
 published: true

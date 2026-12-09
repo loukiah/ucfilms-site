@@ -3,7 +3,6 @@ client: KangaROOS
 title: What moves you?
 slug: kangaroos-what-moves-you
 order: 4
-work_order: 4
 tile_focus: "50% 12%"
 home: true
 published: true
