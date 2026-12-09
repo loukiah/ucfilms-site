@@ -20,15 +20,13 @@ story_de: >-
 credits_en: "Artist: Fink · Director: Loukia Hadjiyianni · Director of photography: Benjamin Osberghaus · Production manager: Lucie Frank · Editing: Loukia Hadjiyianni and Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Production: undercurrent films"
 credits_de: "Künstler: Fink · Regie: Loukia Hadjiyianni · Kamera: Benjamin Osberghaus · Produktionsleitung: Lucie Frank · Schnitt: Loukia Hadjiyianni und Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Produktion: undercurrent films"
 film: https://youtu.be/YLermn1Fav8
-film_title: Wishing for Blue Sky
 film_format: horizontal
 loop: /media/fink-loop.mp4
 loop_link: ""
 loop_start: 0
 poster: /media/fink-poster.jpg
 more_films:
-  - title: Memorise Your Senses
-    link: https://youtu.be/90-RD0mZmok
+  - link: https://youtu.be/90-RD0mZmok
     poster: /media/fink-memorise-poster.jpg
 reels: []
 photos: []
