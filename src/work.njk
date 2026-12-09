@@ -18,9 +18,9 @@ eleventyComputed:
 <section class="work-all wrap">
   <h1 class="work-title">{{ L.work_title | accent | safe }}</h1>
   <ul class="tiles tiles-all" role="list">
-    {%- for p in projects.all %}
+    {%- for p in projects.work %}
     <li>
-      <a class="tile{% if not (p.loop or p.loop_link or p.poster) %} tile-plain{% endif %}" href="{{ p.slug | projectUrl(lang, routes) }}">
+      <a class="tile{% if not (p.loop or p.loop_link or p.poster) %} tile-plain{% endif %}" href="{{ p.slug | projectUrl(lang, routes) }}"{% if p.tile_focus %} style="--focus: {{ p.tile_focus }}"{% endif %}>
         {%- if p.loop or p.loop_link %}{{ loopVideo(p, "tile-media") }}
         {%- elif p.poster %}<img class="tile-media" src="{{ p.poster }}" alt="" loading="lazy">{% endif %}
         <span class="tile-shade" aria-hidden="true"></span>

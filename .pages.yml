@@ -38,6 +38,14 @@ content:
         type: number
         default: 10
         description: Lower numbers come first.
+      - name: work_order
+        label: Position on the Selected work page (optional)
+        type: number
+        description: Lower numbers come first. Leave empty to use the normal order.
+      - name: tile_focus
+        label: Tile framing (optional)
+        type: string
+        description: Which part of the loop stays visible in the wide work strip, e.g. "50% 20%" keeps the top, "50% 80%" the bottom.
       - name: home
         label: Show on the home page
         type: boolean

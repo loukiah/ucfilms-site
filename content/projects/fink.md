@@ -4,6 +4,8 @@ title: "The City Is Coming to Erase It All"
 title_de: "The City Is Coming to Erase It All"
 slug: fink
 order: 2
+work_order: 2
+tile_focus: "50% 42%"
 home: false
 published: true
 category_en: Music video

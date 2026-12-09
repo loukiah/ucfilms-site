@@ -34,6 +34,8 @@ export default function () {
   }
   return {
     all: list,
+    // The Selected work list can have its own order (work_order), e.g. to spread similar-looking tiles apart.
+    work: [...list].sort((a, b) => (a.work_order ?? a.order ?? 999) - (b.work_order ?? b.order ?? 999)),
     // Only projects with a moving thumbnail get a tile: no static tiles.
     featured: list.filter((p) => p.home && hasLoop(p)),
     extra: list.filter((p) => !p.home && hasLoop(p)),

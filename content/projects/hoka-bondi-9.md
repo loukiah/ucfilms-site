@@ -4,6 +4,8 @@ title: Bondi 9 Challenge
 title_de: Bondi 9 Challenge
 slug: hoka-bondi-9
 order: 10
+work_order: 9
+tile_focus: "50% 50%"
 home: false
 published: true
 category_en: Social reel
