@@ -17,7 +17,7 @@ story_de: >-
   <p>Dieser kurze Fashion-Film ist ein sinnliches Porträt: still, elementar und nach innen gewandt. Er folgt dem in LA lebenden Fotografen und Musiker Gérson Lopes durch die Natur und durch private Momente im Studio, in Kleidung von EYN VAS, als wäre sie Teil der Landschaft.</p><p>Getragen von seiner eigenen Klavierkomposition verbindet Out of Time Mode und Stimmung und verwebt Kleidung, Licht und Klang zu einer minimalen, poetischen Erzählung.</p><p>Gedreht in den abgelegenen Dünen von Praia do Brejo Largo und im Musikstudio von Erik Heirman, beides im Alentejo, Portugal.</p>
 credits_en: "Purpose: Branding for website, newsletter and social · Talent and music: Gérson Lopes · Production and creative direction: undercurrent"
 credits_de: "Zweck: Branding für Website, Newsletter und Social Media · Talent und Musik: Gérson Lopes · Produktion und Creative Direction: undercurrent"
-film: https://youtu.be/fexruJFDqqc
+film: https://vimeo.com/1133618285/e99adb3143
 loop: /media/eyn-vas-loop.mp4
 loop_link: ""
 loop_start: 0
