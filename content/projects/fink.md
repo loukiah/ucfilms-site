@@ -11,8 +11,8 @@ category_en: Music video
 category_de: Musikvideo
 location: Cornwall, UK
 year: "2026"
-summary_en: "Two music videos for Fink's album The City Is Coming to Erase It All: Wishing for Blue Sky, with Fin Greenall on the Cornish coast, and Memorise Your Senses, in black and white."
-summary_de: "Zwei Musikvideos zu Finks Album The City Is Coming to Erase It All: Wishing for Blue Sky, mit Fin Greenall an der Küste Cornwalls, und Memorise Your Senses, in Schwarzweiß."
+summary_en: "Two music videos for Fink's album The City Is Coming to Erase It All: Wishing for Blue Sky and Memorise Your Senses, with Fin Greenall on the Cornish coast."
+summary_de: "Zwei Musikvideos zu Finks Album The City Is Coming to Erase It All: Wishing for Blue Sky und Memorise Your Senses, mit Fin Greenall an der Küste Cornwalls."
 story_en: >-
   <p>Wishing for Blue Sky follows Fin Greenall through the cliffs, beaches and weather of Cornwall, where he grew up. We kept it simple: one person, a landscape and a song, shot over a few grey days on the coast.</p>
 story_de: >-
