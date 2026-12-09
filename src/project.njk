@@ -36,7 +36,7 @@ eleventyComputed:
       </button>
       {%- endif %}
     </div>
-    {%- if multi and p.film_title %}<p class="film-caption"><span class="film-num">01</span> {{ p.film_title }}</p>{% endif %}
+    {%- if multi and p.film_title %}<p class="film-caption">{{ p.film_title }}</p>{% endif %}
   </div>
 
   {%- if p.more_films and p.more_films.length %}
@@ -49,7 +49,7 @@ eleventyComputed:
         <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>
       </button>
     </div>
-    {%- if mf.title %}<p class="film-caption"><span class="film-num">0{{ loop.index + 1 }}</span> {{ mf.title }}</p>{% endif %}
+    {%- if mf.title %}<p class="film-caption">{{ mf.title }}</p>{% endif %}
     </div>
     {%- endif %}{% endfor %}
   </div>
