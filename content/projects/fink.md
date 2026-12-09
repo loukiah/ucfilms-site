@@ -14,11 +14,11 @@ year: "2026"
 summary_en: "Two music videos for Fink's album The City Is Coming to Erase It All: Wishing for Blue Sky and Memorise Your Senses, with Fin Greenall on the Cornish coast."
 summary_de: "Zwei Musikvideos zu Finks Album The City Is Coming to Erase It All: Wishing for Blue Sky und Memorise Your Senses, mit Fin Greenall an der Küste Cornwalls."
 story_en: >-
-  <p>Wishing for Blue Sky follows Fin Greenall through the cliffs, beaches and weather of Cornwall, where he grew up. We kept it simple: one person, a landscape and a song, shot over a few grey days on the coast.</p>
+  <p>We shot both videos in Cornwall, where Fin grew up. His band came along, and we all stayed at a recording studio that became our base for the shoot. Wishing for Blue Sky follows Fin through the coast around it; in Memorise Your Senses the band is part of the film too.</p>
 story_de: >-
-  <p>Wishing for Blue Sky folgt Fin Greenall durch die Klippen, Strände und das Wetter Cornwalls, wo er aufgewachsen ist. Wir haben es einfach gehalten: ein Mensch, eine Landschaft und ein Song, gedreht an ein paar grauen Tagen an der Küste.</p>
-credits_en: "Artist: Fink · Director: Loukia Hadjiyianni · Director of photography: Benjamin Osberghaus · Editing: Loukia Hadjiyianni and Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Production: undercurrent"
-credits_de: "Künstler: Fink · Regie: Loukia Hadjiyianni · Kamera: Benjamin Osberghaus · Schnitt: Loukia Hadjiyianni und Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Produktion: undercurrent"
+  <p>Wir haben beide Videos in Cornwall gedreht, wo Fin aufgewachsen ist. Seine Band war dabei, und wir haben alle in einem Tonstudio gewohnt, das während des Drehs unsere Basis war. Wishing for Blue Sky folgt Fin durch die Küstenlandschaft rundherum; in Memorise Your Senses ist auch die Band Teil des Films.</p>
+credits_en: "Artist: Fink · Director: Loukia Hadjiyianni · Director of photography: Benjamin Osberghaus · Production manager: Lucie Frank · Editing: Loukia Hadjiyianni and Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Production: undercurrent films"
+credits_de: "Künstler: Fink · Regie: Loukia Hadjiyianni · Kamera: Benjamin Osberghaus · Produktionsleitung: Lucie Frank · Schnitt: Loukia Hadjiyianni und Benjamin Osberghaus (Wishing for Blue Sky), Justine Silakaktina (Memorise Your Senses) · Produktion: undercurrent films"
 film: https://youtu.be/YLermn1Fav8
 film_title: Wishing for Blue Sky
 film_format: horizontal
