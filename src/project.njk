@@ -23,12 +23,14 @@ eleventyComputed:
 {%- set story = p | t("story", lang) -%}
 {%- set credits = p | t("credits", lang) -%}
 <article class="project">
+  {%- set vertical = p.film_format == 'vertical' or (p.film and '/shorts/' in p.film) %}
+  {%- set ptitle = p | t("title", lang) %}
+  {%- if vertical %}
   <header class="project-head wrap">
-    {% set ptitle = p | t("title", lang) %}<h1 class="project-title">{{ p.client }}{% if ptitle %} <em class="accent">{{ ptitle }}</em>{% endif %}</h1>
+    <h1 class="project-title">{{ p.client }}{% if ptitle %} <em class="accent">{{ ptitle }}</em>{% endif %}</h1>
   </header>
-
   <div class="wrap">
-    <div class="film{% if p.film_format == 'vertical' or (p.film and '/shorts/' in p.film) %} film--vertical{% endif %}" data-film{% if film %} data-embed="{{ film.src }}" data-kind="{{ film.kind }}"{% endif %}>
+    <div class="film film--vertical" data-film{% if film %} data-embed="{{ film.src }}" data-kind="{{ film.kind }}"{% endif %}>
       {{ loopVideo(p, "film-media") }}
       {%- if film %}
       <button type="button" class="film-play" data-play aria-label="{{ L.play_film }}: {{ p.client }}">
@@ -36,23 +38,34 @@ eleventyComputed:
       </button>
       {%- endif %}
     </div>
-    {%- if multi and p.film_title %}<p class="film-caption">{{ p.film_title }}</p>{% endif %}
   </div>
-
-  {%- if p.more_films and p.more_films.length %}
-  <div class="wrap more-films">
-    {%- for mf in p.more_films %}{% set e = mf.link | embed %}{% if e %}
-    <div class="more-film">
-    <div class="film" data-film data-embed="{{ e.src }}" data-kind="{{ e.kind }}">
-      {%- if mf.poster %}<img class="film-media" src="{{ mf.poster }}" alt="" loading="lazy">{% endif %}
-      <button type="button" class="film-play" data-play aria-label="{{ L.play_film }}: {{ p.client }} {{ loop.index + 1 }}">
+  {%- else %}
+  {#- Full-bleed stage: the film fills the screen width and plays in place. Extra films play in the same stage, one after the other. -#}
+  <section class="stage" data-stage{% if entry.nextSlug != entry.slug %} data-next-url="{{ routes.work[lang] }}{{ entry.nextSlug }}/" data-next-name="{{ entry.next.client }}"{% endif %} data-next-label="{{ L.next }}">
+    <div class="stage-film" data-film{% if film %} data-embed="{{ film.src }}" data-kind="{{ film.kind }}"{% endif %}>
+      {{ loopVideo(p, "film-media") }}
+      <div class="stage-caption wrap">
+        <h1 class="project-title">{{ p.client }}{% if ptitle %} <em class="accent">{{ ptitle }}</em>{% endif %}</h1>
+      </div>
+      {%- if film %}
+      <button type="button" class="film-play" data-play aria-label="{{ L.play_film }}: {{ p.client }}">
         <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>
       </button>
+      {%- endif %}
     </div>
-    {%- if mf.title %}<p class="film-caption">{{ mf.title }}</p>{% endif %}
-    </div>
+  </section>
+  {%- if film and p.more_films and p.more_films.length %}
+  <div class="wrap film-picker" role="list">
+    <button type="button" class="pick is-current" role="listitem" data-pick data-embed="{{ film.src }}" data-kind="{{ film.kind }}" aria-label="{{ L.play_film }} 1">
+      {%- if p.poster %}<img src="{{ p.poster }}" alt="" loading="lazy">{% endif %}
+    </button>
+    {%- for mf in p.more_films %}{% set e = mf.link | embed %}{% if e %}
+    <button type="button" class="pick" role="listitem" data-pick data-embed="{{ e.src }}" data-kind="{{ e.kind }}" aria-label="{{ L.play_film }} {{ loop.index + 1 }}">
+      {%- if mf.poster %}<img src="{{ mf.poster }}" alt="" loading="lazy">{% endif %}
+    </button>
     {%- endif %}{% endfor %}
   </div>
+  {%- endif %}
   {%- endif %}
 
   <div class="project-body wrap">

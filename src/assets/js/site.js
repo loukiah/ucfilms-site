@@ -188,27 +188,101 @@
   });
 
   /* ---------- Full film: load the player only on click ---------- */
-  document.querySelectorAll("[data-film]").forEach(function (film) {
+  // Builds the player for a film. Vimeo, YouTube and files report when they end,
+  // so the next film (or the next project) can start without another click.
+  function makePlayer(src, kind, label, onEnd) {
+    var el;
+    if (kind === "file") {
+      el = document.createElement("video");
+      el.className = "film-full"; el.src = src; el.controls = true; el.autoplay = true; el.playsInline = true;
+      el.addEventListener("ended", onEnd);
+      return el;
+    }
+    el = document.createElement("iframe");
+    el.src = src;
+    el.title = label || "Film";
+    el.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media";
+    el.allowFullscreen = true;
+    function listen(e) {
+      if (e.source !== el.contentWindow) return;
+      var d = e.data;
+      if (typeof d === "string") { try { d = JSON.parse(d); } catch (x) { return; } }
+      if (!d) return;
+      var ended = (kind === "vimeo" && (d.event === "finish" || d.event === "ended")) ||
+        (kind === "youtube" && ((d.event === "onStateChange" && d.info === 0) || (d.event === "infoDelivery" && d.info && d.info.playerState === 0)));
+      if (ended) { window.removeEventListener("message", listen); onEnd(); }
+    }
+    window.addEventListener("message", listen);
+    el.addEventListener("load", function () {
+      var w = el.contentWindow;
+      if (kind === "vimeo") {
+        w.postMessage(JSON.stringify({ method: "addEventListener", value: "finish" }), "*");
+        w.postMessage(JSON.stringify({ method: "addEventListener", value: "ended" }), "*");
+      } else if (kind === "youtube") {
+        w.postMessage(JSON.stringify({ event: "listening", id: 1 }), "*");
+        w.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onStateChange"] }), "*");
+      }
+    });
+    return el;
+  }
+
+  function startFilm(film, src, kind, label, onEnd) {
+    film.querySelectorAll("iframe, video.film-full, .stage-next").forEach(function (x) { x.remove(); });
+    var bg = film.querySelector("video[data-loop]");
+    if (bg) bg.pause();
+    var el = makePlayer(src, kind, label, onEnd || function () {});
+    film.appendChild(el);
+    film.classList.add("is-playing");
+    el.focus && el.focus();
+  }
+
+  var stage = document.querySelector("[data-stage]");
+  var picks = Array.prototype.slice.call(document.querySelectorAll("[data-pick]"));
+
+  function showNextProject(film) {
+    if (!stage || !stage.dataset.nextUrl) return;
+    var box = document.createElement("a");
+    box.className = "stage-next";
+    box.href = stage.dataset.nextUrl + "#play";
+    box.innerHTML = '<span class="next-label"></span><span class="next-name"></span>';
+    box.querySelector(".next-label").textContent = stage.dataset.nextLabel;
+    box.querySelector(".next-name").textContent = stage.dataset.nextName;
+    film.appendChild(box);
+    var t = setTimeout(function () { location.href = box.href; }, 6000);
+    box.addEventListener("click", function () { clearTimeout(t); });
+    film.addEventListener("click", function stop(e) { if (e.target !== box && !box.contains(e.target)) { clearTimeout(t); box.remove(); film.removeEventListener("click", stop); } });
+  }
+
+  function playIndex(i) {
+    var film = stage.querySelector("[data-film]");
+    var src = picks.length ? picks[i].dataset.embed : film.dataset.embed;
+    var kind = picks.length ? picks[i].dataset.kind : film.dataset.kind;
+    picks.forEach(function (p, j) { p.classList.toggle("is-current", j === i); });
+    startFilm(film, src, kind, document.title, function () {
+      if (picks.length && i + 1 < picks.length) playIndex(i + 1);
+      else showNextProject(film);
+    });
+  }
+
+  if (stage) {
+    var stageBtn = stage.querySelector("[data-play]");
+    if (stageBtn) stageBtn.addEventListener("click", function () { playIndex(0); });
+    picks.forEach(function (p, i) {
+      p.addEventListener("click", function () {
+        playIndex(i);
+        var r = stage.getBoundingClientRect();
+        if (r.top < 0 || r.top > 120) window.scrollTo({ top: window.scrollY + r.top - 80, behavior: "smooth" });
+      });
+    });
+    // Arriving from the previous project's "next": start right away.
+    if (location.hash === "#play" && stageBtn) { history.replaceState(null, "", location.pathname); playIndex(0); }
+  }
+
+  // Vertical films keep the simple player.
+  document.querySelectorAll(".film[data-film]").forEach(function (film) {
     var btn = film.querySelector("[data-play]");
     if (!btn) return;
-    btn.addEventListener("click", function () {
-      var src = film.dataset.embed, kind = film.dataset.kind, el;
-      if (kind === "file") {
-        el = document.createElement("video");
-        el.className = "film-full"; el.src = src; el.controls = true; el.autoplay = true; el.playsInline = true;
-      } else {
-        el = document.createElement("iframe");
-        el.src = src;
-        el.title = btn.getAttribute("aria-label") || "Film";
-        el.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media";
-        el.allowFullscreen = true;
-      }
-      var bg = film.querySelector("video[data-loop]");
-      if (bg) bg.pause();
-      film.appendChild(el);
-      film.classList.add("is-playing");
-      el.focus && el.focus();
-    });
+    btn.addEventListener("click", function () { startFilm(film, film.dataset.embed, film.dataset.kind, btn.getAttribute("aria-label")); });
   });
 
   /* ---------- Case study ---------- */
