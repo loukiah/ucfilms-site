@@ -8,6 +8,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ fullTitle }}</title>
 <meta name="description" content="{{ desc }}">
+{%- if pageKind == "home" %}
+<meta name="msvalidate.01" content="D4590176853761D3B8B4D3EA2F16A024">
+{%- endif %}
 <link rel="canonical" href="{{ site.url }}{{ selfUrl }}">
 <link rel="alternate" hreflang="en" href="{{ site.url }}{{ enUrl }}">
 <link rel="alternate" hreflang="de" href="{{ site.url }}{{ deUrl }}">
