@@ -11,22 +11,6 @@ eleventyComputed:
   selfUrl: "{{ routes.home[lang] }}"
   enUrl: "{{ routes.home.en }}"
   deUrl: "{{ routes.home.de }}"
-  schema:
-    "@context": "https://schema.org"
-    "@type": "Organization"
-    name: "undercurrent films"
-    url: "https://ucfilms.de"
-    email: "hello@ucfilms.de"
-    logo: "https://ucfilms.de/assets/favicon.svg"
-    address:
-      "@type": "PostalAddress"
-      streetAddress: "Akazienstr. 11"
-      postalCode: "10823"
-      addressLocality: "Berlin"
-      addressCountry: "DE"
-    sameAs:
-      - "https://www.instagram.com/undercurrent.films/"
-      - "https://www.linkedin.com/company/under-curent/"
 ---
 {%- from "macros.njk" import loopVideo, wavePath -%}
 {%- set L = i18n[lang] -%}

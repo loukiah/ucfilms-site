@@ -25,6 +25,9 @@
 <link rel="preload" href="/assets/fonts/fraunces-latin-full-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v={{ build }}">
+{%- if pageKind == "home" or pageKind == "about" or pageKind == "contact" %}
+<script type="application/ld+json">{{ org | json | safe }}</script>
+{%- endif %}
 {%- if schema %}
 <script type="application/ld+json">{{ schema | json | safe }}</script>
 {%- endif %}

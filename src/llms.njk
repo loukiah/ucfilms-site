@@ -1,0 +1,33 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# undercurrent films
+
+> {{ org.description | safe }}
+
+- Website: {{ site.url }} (English) and {{ site.url }}/de/ (German)
+- Location: Berlin, Germany ({{ org.address.streetAddress }}, {{ org.address.postalCode }} Berlin)
+- Contact: {{ site.email }}
+- Founders: Omid Mohadjeri (Creative Producer) and Loukia Hadjiyianni (Creative Director, director)
+- Works with a regular circle of cinematographers, editors, colourists and composers in Berlin.
+- Brands worked with include Roborock, Navimow (Segway), Valerion (AWOL), Radisson Collection, HOKA, KangaROOS, Fujifilm, Volkswagen and Wolt, and the musician Fink.
+
+## Services
+
+- Brand films and commercials
+- Social media content and campaigns
+- Music videos
+- Production in Berlin and across Germany, and shoots abroad
+- Cross-border productions for international brands working in Europe
+
+## Work
+
+{% for p in projects.all -%}
+- [{{ p.client }}{% set tt = p | t("title", "en") %}{% if tt %}: {{ tt | safe }}{% endif %}]({{ site.url }}{{ p.slug | projectUrl("en", routes) }}): {{ p | t("summary", "en") | plain | safe }}{% if p.location %} Location: {{ p.location }}.{% endif %}{% if p.category_en %} Type: {{ p.category_en }}.{% endif %}
+{% endfor %}
+## Pages
+
+- [About]({{ site.url }}{{ routes.about.en }})
+- [Team]({{ site.url }}{{ routes.team.en }})
+- [Contact]({{ site.url }}{{ routes.contact.en }})

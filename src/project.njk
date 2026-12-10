@@ -22,6 +22,7 @@ eleventyComputed:
 {%- set multi = p.more_films and p.more_films.length %}
 {%- set story = p | t("story", lang) -%}
 {%- set credits = p | t("credits", lang) -%}
+<script type="application/ld+json">{{ p | projectSchema(lang, routes.work[lang] + entry.slug + "/", site.url) | safe }}</script>
 <article class="project">
   {%- set vertical = p.film_format == 'vertical' or (p.film and '/shorts/' in p.film) %}
   {%- set ptitle = p | t("title", lang) %}
