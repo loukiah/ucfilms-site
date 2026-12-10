@@ -24,6 +24,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/media": "media" });
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
+  // Google Search Console ownership file: keep it, or the site loses verification.
+  eleventyConfig.addPassthroughCopy({ "src/google2c4e62151b962591.html": "google2c4e62151b962591.html" });
   eleventyConfig.addPassthroughCopy({ "src/.nojekyll": ".nojekyll" });
 
   // Pick the field for the current language, falling back to English.
