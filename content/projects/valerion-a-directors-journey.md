@@ -41,8 +41,8 @@ story_de: >-
 
   Unsere Interpretation eines Branded-Content-Films, nachhaltig produziert in
   Berlin, mit einem Team aus aufstrebenden Talenten und erfahrenen Profis.
-credits_en: "Director: Loukia Hadjiyianni · Co-director: Omid Mohadjeri · Director of photography: Janis Brod · Gaffer: Benjamin Osberghaus · Steadicam: Moritz Pflock · Lighting assistant: Renzo Mencarini · Production assistant: Mascha Ronja · Editor: Omid Mohadjeri · Production: undercurrent films"
-credits_de: "Regie: Loukia Hadjiyianni · Co-Regie: Omid Mohadjeri · Kamera: Janis Brod · Oberbeleuchter: Benjamin Osberghaus · Steadicam: Moritz Pflock · Lichtassistenz: Renzo Mencarini · Produktionsassistenz: Mascha Ronja · Schnitt: Omid Mohadjeri · Produktion: undercurrent films"
+credits_en: "Client: Valerion · Director: Loukia Hadjiyianni · Co-director: Omid Mohadjeri · DP & colourist: Janis Brod · Steadicam: Moritz Pflock · 1st AC: Renzo Mencarini · Gaffer: Benjamin Osberghaus · Best girl: Mascha Ronja · Editor: Omid Mohadjeri · Studio: Raw Studios Berlin · Music: Cosmica by Sublab & Azaleh · Production: undercurrent films"
+credits_de: "Kunde: Valerion · Regie: Loukia Hadjiyianni · Co-Regie: Omid Mohadjeri · Kamera & Color Grading: Janis Brod · Steadicam: Moritz Pflock · 1. Kameraassistenz: Renzo Mencarini · Oberbeleuchter: Benjamin Osberghaus · Best Girl: Mascha Ronja · Schnitt: Omid Mohadjeri · Studio: Raw Studios Berlin · Musik: Cosmica von Sublab & Azaleh · Produktion: undercurrent films"
 film: https://youtu.be/Rg65gVygt0c
 loop: /media/valerion-loop.mp4
 loop_start: 0
