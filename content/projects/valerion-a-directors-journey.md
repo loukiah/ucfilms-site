@@ -41,6 +41,8 @@ story_de: >-
 
   Unsere Interpretation eines Branded-Content-Films, nachhaltig produziert in
   Berlin, mit einem Team aus aufstrebenden Talenten und erfahrenen Profis.
+credits_en: "Director: Loukia Hadjiyianni · Co-director: Omid Mohadjeri · Director of photography: Janis Brod · Gaffer: Benjamin Osberghaus · Steadicam: Moritz Pflock · Lighting assistant: Renzo Mencarini · Production assistant: Mascha Ronja · Editor: Omid Mohadjeri · Production: undercurrent films"
+credits_de: "Regie: Loukia Hadjiyianni · Co-Regie: Omid Mohadjeri · Kamera: Janis Brod · Oberbeleuchter: Benjamin Osberghaus · Steadicam: Moritz Pflock · Lichtassistenz: Renzo Mencarini · Produktionsassistenz: Mascha Ronja · Schnitt: Omid Mohadjeri · Produktion: undercurrent films"
 film: https://youtu.be/Rg65gVygt0c
 loop: /media/valerion-loop.mp4
 loop_start: 0
