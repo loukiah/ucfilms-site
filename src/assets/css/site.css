@@ -676,3 +676,6 @@ button.person-card:hover .person-more { color: var(--paper); }
   .stage-next { right: 12px; bottom: 12px; padding: 10px 14px; }
   .stage-next .next-name { font-size: 18px; }
 }
+
+/* Tagline: what we are on one line, rotating word on the next */
+.tagline .rotate { display: block; }
