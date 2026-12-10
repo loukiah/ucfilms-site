@@ -3,6 +3,7 @@ client: Mimosa Collection
 title: Sylt
 slug: mimosa-sylt
 order: 3
+work_order: 3
 home: true
 published: true
 category_en: Hotel image film

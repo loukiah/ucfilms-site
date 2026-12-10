@@ -4,6 +4,7 @@ title: A Celtic Journey
 title_de: A Celtic Journey
 slug: space-time-architects
 order: 6
+work_order: 8
 home: true
 published: true
 category_en: Documentary and social content

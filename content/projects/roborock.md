@@ -4,6 +4,7 @@ title: "Every Floor Has Its Story"
 title_de: "Jeder Boden hat seine Geschichte"
 slug: roborock
 order: 1
+work_order: 1
 tile_focus: "50% 72%"
 home: true
 published: true
