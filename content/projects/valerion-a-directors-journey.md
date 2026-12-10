@@ -43,7 +43,7 @@ story_de: >-
   Berlin, mit einem Team aus aufstrebenden Talenten und erfahrenen Profis.
 credits_en: "Client: Valerion · Director: Loukia Hadjiyianni · Co-director: Omid Mohadjeri · DP & colourist: Janis Brod · Steadicam: Moritz Pflock · 1st AC: Renzo Mencarini · Gaffer: Benjamin Osberghaus · Best girl: Mascha Ronja · Best boy: Clément · BTS: John Mio Mehnert · PA: Masha Naumenko · Editor: Omid Mohadjeri · Studio: Raw Studios Berlin · Performer: Dori · Music: Cosmica by Sublab & Azaleh · Production: undercurrent films"
 credits_de: "Kunde: Valerion · Regie: Loukia Hadjiyianni · Co-Regie: Omid Mohadjeri · Kamera & Color Grading: Janis Brod · Steadicam: Moritz Pflock · 1. Kameraassistenz: Renzo Mencarini · Oberbeleuchter: Benjamin Osberghaus · Best Girl: Mascha Ronja · Best Boy: Clément · BTS: John Mio Mehnert · Produktionsassistenz: Masha Naumenko · Schnitt: Omid Mohadjeri · Studio: Raw Studios Berlin · Performance: Dori · Musik: Cosmica von Sublab & Azaleh · Produktion: undercurrent films"
-film: https://youtu.be/Rg65gVygt0c
+film: https://vimeo.com/1044382616
 loop: /media/valerion-loop.mp4
 loop_start: 0
 client_website: https://valerion.com
