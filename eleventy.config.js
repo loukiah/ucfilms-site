@@ -47,6 +47,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("embed", (url) => videoEmbed(url));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
+  // Changes on every build, so browsers fetch the new CSS and JS instead of an old cached copy.
+  const BUILD = Date.now().toString(36);
+  eleventyConfig.addGlobalData("build", BUILD);
   eleventyConfig.addFilter("isoDate", () => new Date().toISOString().slice(0, 10));
   eleventyConfig.addFilter("absolute", (path, base) => {
     if (!path) return "";
