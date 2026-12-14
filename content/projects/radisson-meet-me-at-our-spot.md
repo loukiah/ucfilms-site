@@ -3,6 +3,7 @@ client: Radisson Collection
 title: Meet me at our spot
 slug: radisson-meet-me-at-our-spot
 order: 8
+upload_date: "2026-11-24"
 work_order: 7
 tile_focus: "50% 40%"
 home: false

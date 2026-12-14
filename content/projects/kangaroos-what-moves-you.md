@@ -3,6 +3,7 @@ client: KangaROOS
 title: What moves you?
 slug: kangaroos-what-moves-you
 order: 4
+upload_date: "2026-11-24"
 work_order: 4
 tile_focus: "50% 12%"
 home: true

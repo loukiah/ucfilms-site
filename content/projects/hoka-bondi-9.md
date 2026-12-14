@@ -4,6 +4,7 @@ title: Bondi 9 Challenge
 title_de: Bondi 9 Challenge
 slug: hoka-bondi-9
 order: 10
+upload_date: "2026-11-24"
 work_order: 10
 tile_focus: "50% 50%"
 home: false

@@ -3,6 +3,7 @@ client: EYN VAS
 title: Out of Time
 slug: eyn-vas-out-of-time
 order: 7
+upload_date: "2026-11-24"
 work_order: 9
 home: false
 published: true

@@ -4,6 +4,7 @@ title: Brand film
 title_de: Markenfilm
 slug: siz-fashion
 order: 9
+upload_date: "2026-11-24"
 work_order: 11
 home: true
 published: false

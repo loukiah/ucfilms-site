@@ -38,6 +38,10 @@ content:
         type: number
         default: 10
         description: Lower numbers come first.
+      - name: upload_date
+        label: Date the film went online (for Google)
+        type: date
+        description: Google needs this to show the film in video results. Set it when adding a new project.
       - name: work_order
         label: Position on the Selected work page (optional)
         type: number

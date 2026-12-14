@@ -4,6 +4,7 @@ title: "#PrecisionACED at the Bad Homburg Open"
 title_de: "#PrecisionACED bei den Bad Homburg Open"
 slug: navimow
 order: 9.5
+upload_date: "2026-11-24"
 work_order: 5
 home: true
 published: true

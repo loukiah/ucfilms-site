@@ -3,6 +3,7 @@ client: Mimosa Collection
 title: Sylt
 slug: mimosa-sylt
 order: 3
+upload_date: "2026-11-24"
 work_order: 3
 home: true
 published: true

@@ -4,6 +4,7 @@ title: A Celtic Journey
 title_de: A Celtic Journey
 slug: space-time-architects
 order: 6
+upload_date: "2026-11-24"
 work_order: 8
 home: true
 published: true
