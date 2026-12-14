@@ -13,7 +13,5 @@ eleventyComputed:
   enUrl: "{{ routes.contact.en }}"
   deUrl: "{{ routes.contact.de }}"
 ---
-{%- set L = i18n[lang] -%}
-<section class="contact-page wrap">
-  <a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
-</section>
+<meta http-equiv="refresh" content="0; url={{ routes.about[lang] }}#hello">
+<p class="wrap"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
