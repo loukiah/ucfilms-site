@@ -1,0 +1,140 @@
+---
+# Company introduction (content from the UC Company Intro 2027 PDF). Not linked anywhere, not in the sitemap, not indexed.
+permalink: /intro-fbb2bedc/
+layout: base.njk
+lang: en
+noindex: true
+pageKind: intro
+pageTitle: Company introduction
+selfUrl: /intro-fbb2bedc/
+enUrl: /intro-fbb2bedc/
+deUrl: /intro-fbb2bedc/
+signature:
+  - { t: "Human-Centric", d: "We stay close to real people and real moments, so your audience can actually relate." }
+  - { t: "Global Insight, Local Precision", d: "We translate your story across borders while keeping every frame rooted in local culture and nuance." }
+  - { t: "Artistic Excellence", d: "We bring festival‑level visual storytelling to your brand films, giving your message cinematic weight." }
+  - { t: "Cutting-Edge Tools", d: "We use the newest camera and post-production technologies, including AI‑driven tools and workflows to create films that still feel human." }
+  - { t: "Agile Crews & Process", d: "We show up as a small, focused team of experts so production feels light - while the results look big." }
+clients: [roborock, segway, sixsenses, radisson, bmw, mercedes, hoka, kangaroos, valerion, fujifilm, warner, musikparade, redsea, worldvision, wfc, globalgoals]
+speed:
+  - { img: hoka, client: "HOKA", what: "Brand Activation Film", href: "/work/hoka-bondi-9/#play" }
+  - { img: zebra, client: "Zebra", what: "Tradefair Brand Highlight", href: "https://drive.google.com/file/d/1YbP-8-bjLiJOKyIWlBve2-qveFODRdnh/view?usp=sharing" }
+  - { img: musikparade, client: "Musikparade", what: "Event Film", href: "https://drive.google.com/file/d/1IpjTHGxb0vLG8_6FHsGV88hvUZyxd3YP/view?usp=sharing" }
+  - { img: roborock, client: "Roborock", what: "User Story Campaign", href: "/work/roborock/#play" }
+  - { img: radisson, client: "Radisson Collection", what: "Influencer Campaign", href: "https://www.instagram.com/reel/DRuB6bBAlDz/" }
+  - { img: navimow, client: "NAVIMOW x BHO", what: "Brand Activation", href: "/work/navimow/#play" }
+depth:
+  - { img: valerion, client: "Valerion Tech Global", what: "Branded Documentary", href: "/work/valerion-a-directors-journey/#play" }
+  - { img: kangaroos, client: "KangaROOS", what: "Branded Narrative", href: "/work/kangaroos-what-moves-you/#play" }
+  - { img: eynvas, client: "EYN VAS", what: "Fashion Film", href: "https://www.instagram.com/reel/DNJLUV6vqiQ/", portrait: true }
+  - { img: mimosa, client: "Mimosa Collection Sylt", what: "Landing Page Film", href: "/work/mimosa-sylt/#play" }
+  - { img: sta, client: "STA Celtic", what: "Long-Form Cinematic Documentary", href: "/work/space-time-architects/#play" }
+leaders:
+  - { name: "Hattie Yu", role: "Executive Producer", photo: "/media/team-hattie.jpg", li: "https://www.linkedin.com/in/hattiey/", bio: "International producer with experience across Europe, China, the U.S. and Australia. Strong background in cross-border cultural projects, production, distribution and AV-tech business expansion. Leads initial client communication and onboarding." }
+  - { name: "Omid Mohadjeri", role: "Creative Producer", photo: "/media/team-omid.jpg", li: "https://www.linkedin.com/in/omid-mohadjeri/", bio: "11+ years of international production across 25+ countries. Background in long-form documentary for cinema, including a 90-minute film built around 205 interviews. Leads creative strategy, client communication and production management." }
+  - { name: "Loukia Hadjiyianni", role: "Creative Director", photo: "/media/team-loukia.jpg", li: "https://www.linkedin.com/in/loukiaa/", bio: "Director and photographer working across portraits, narrative films and commercial pieces. Brings emotional precision, visual sensitivity and a strong eye for human presence and atmosphere. Creates visual and narrative systems and leads creative execution." }
+ciCrew:
+  - { name: "Benjamin Osberghaus", role: "Director of Photography", img: benjamin }
+  - { name: "Janis Brod", role: "Director of Photography", img: janis }
+  - { name: "Vanya Kholodnikov", role: "Social-First Editor", img: vanya }
+  - { name: "Üni So", role: "Senior Editor", img: uni }
+  - { name: "Valentino Rentz", role: "VFX Specialist", img: valentino }
+  - { name: "Kyle Steven Gollob", role: "Sound Designer & Music Composer", img: kyle }
+---
+{%- macro work(items) -%}
+<ul class="ci-work" role="list">
+  {%- for w in items %}
+  <li>
+    <a href="{{ w.href }}"{% if 'http' in w.href %} target="_blank" rel="noopener"{% endif %}>
+      <span class="ci-thumb{% if w.portrait %} ci-thumb--portrait{% endif %}"><img src="/media/intro/{{ w.img }}.jpg" alt="" loading="lazy"><span class="ci-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+      <span class="ci-cap"><strong>{{ w.client }}</strong> {{ w.what }}</span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endmacro -%}
+
+<article class="ci">
+  <header class="ci-hero wrap">
+    <p class="ci-kicker">Company introduction</p>
+    <h1 class="ci-title">Cinematic films that turn real moments into <em class="accent">brand trust.</em></h1>
+    <p class="ci-lead">We shape authentic moments into emotional, campaign‑ready assets your audience can actually relate with.</p>
+  </header>
+
+  <section class="ci-sec wrap">
+    <p class="ci-label">Company at a glance</p>
+    <h2 class="ci-h2">A Berlin-based film production company with international roots and impact</h2>
+    <div class="ci-glance">
+      <div class="ci-text">
+        <p>undercurrent films was born by the desire to create cinematic visuals that feel real and authentic.</p>
+        <p>We create premium films for companies and organizations - helping them build trust with their audiences.</p>
+        <p>We are increasingly working with sustainable companies and execute each production in a sustainable and ethical manner.</p>
+        <p>Besides our services, we also develop and produce our own productions: narrative films for cinema, both fiction and documentary.</p>
+      </div>
+      <div>
+        <div class="ci-stats">
+          <div><strong>15+</strong><span>Years experience</span></div>
+          <div><strong>25+</strong><span>Countries filmed</span></div>
+          <div><strong>DE·EN·CN</strong><span>Working context</span></div>
+        </div>
+        <ul class="ci-tags" role="list"><li>Cross-border insight</li><li>Artistic excellence</li><li>Agile production</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ci-sec wrap">
+    <p class="ci-label">Our signature</p>
+    <h2 class="ci-h2">Films that make people trust you</h2>
+    <ul class="ci-sig" role="list">
+      {%- for s in signature %}
+      <li><h3>{{ s.t }}</h3><p>{{ s.d }}</p></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section class="ci-sec wrap">
+    <p class="ci-label">Clients</p>
+    <h2 class="ci-h2">Brands and institutions we’ve worked with</h2>
+    <ul class="ci-logos" role="list">
+      {%- for c in clients %}<li><img src="/media/intro/logo-{{ c }}.jpg" alt="{{ c }}" loading="lazy"></li>{% endfor %}
+    </ul>
+  </section>
+
+  <section class="ci-sec wrap">
+    <p class="ci-label">Selected work</p>
+    <h2 class="ci-h2">Human trust across industries</h2>
+    <h3 class="ci-h3">Speed</h3>
+    <p class="ci-note">Fast, rhythmic cuts built for impact and instant impression.</p>
+    {{ work(speed) }}
+    <h3 class="ci-h3">Depth</h3>
+    <p class="ci-note">Branded narrative and documentary work with more room to breathe.</p>
+    {{ work(depth) }}
+  </section>
+
+  <section class="ci-sec wrap">
+    <p class="ci-label">Core team</p>
+    <h2 class="ci-h2">Leadership</h2>
+    <ul class="ci-leaders" role="list">
+      {%- for m in leaders %}
+      <li>
+        <a href="{{ m.li }}" target="_blank" rel="noopener"><img src="{{ m.photo }}" alt="{{ m.name }}" loading="lazy"></a>
+        <h3><a href="{{ m.li }}" target="_blank" rel="noopener">{{ m.name }}</a></h3>
+        <p class="ci-role">{{ m.role }}</p>
+        <p>{{ m.bio }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    <h2 class="ci-h2 ci-h2--sub">Crew &amp; post</h2>
+    <ul class="ci-crew" role="list">
+      {%- for c in ciCrew %}
+      <li><img src="/media/intro/crew-{{ c.img }}.jpg" alt="{{ c.name }}" loading="lazy"><h3>{{ c.name }}</h3><p class="ci-role">{{ c.role }}</p></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section class="ci-end wrap">
+    <h2 class="ci-title">Work with us</h2>
+    <p><a class="link-accent" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p class="ci-note"><a class="link-accent" href="/">ucfilms.de</a></p>
+  </section>
+</article>
