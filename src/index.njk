@@ -24,7 +24,7 @@ eleventyComputed:
 {%- set featured = projects.featured -%}
 {%- set extra = projects.extra -%}
 <section id="work" class="work wrap" aria-label="{{ L.work }}">
-  <ul class="tiles tiles-home" role="list">
+  <ul class="tiles" role="list">
     {%- for p in featured %}
     <li>
       <a class="tile" href="{{ p.slug | projectUrl(lang, routes) }}">
