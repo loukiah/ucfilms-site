@@ -715,3 +715,15 @@ button.person-card:hover .person-more { color: var(--paper); }
 .tiles-home .tile-shade { background: linear-gradient(to top, rgba(14,13,11,.55), rgba(14,13,11,0) 45%) !important; }
 .tiles-home .tile-client { font-family: var(--sans); font-weight: 500; font-size: 13px !important; letter-spacing: .08em; text-transform: uppercase; }
 .tiles-home .tile-title { display: block !important; font-family: var(--sans); font-size: 13px !important; letter-spacing: .08em; text-transform: uppercase; font-style: normal; color: rgba(246,243,236,.75); }
+
+/* Dec 14: bigger work tiles (two per row) and names in the site serif, normal case */
+.tiles-all { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.tiles-all .tile { padding: 24px 28px; }
+.tiles-all .tile-client, .tiles-home .tile-client { font-family: var(--serif); font-weight: 400; font-size: clamp(22px, 1.9vw, 28px) !important; letter-spacing: -0.01em; text-transform: none; }
+.tiles-all .tile-title, .tiles-home .tile-title { font-family: var(--serif); font-style: italic; font-size: clamp(16px, 1.2vw, 19px) !important; letter-spacing: 0; text-transform: none; color: rgba(246,243,236,.8); }
+@media (max-width: 760px) {
+  .tiles-all { grid-template-columns: 1fr; }
+  .tiles-all .tile, .tiles-home .tile { padding: 16px 18px; }
+  .tiles-all .tile-client, .tiles-home .tile-client { font-size: 21px !important; }
+  .tiles-all .tile-title, .tiles-home .tile-title { font-size: 15px !important; }
+}
