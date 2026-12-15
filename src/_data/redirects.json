@@ -46,5 +46,237 @@
   {
     "from": "/projects-2/hoka-bondi-9/",
     "to": "/de/arbeiten/hoka-bondi-9/"
+  },
+  {
+    "from": "/en/projects/",
+    "to": "/work/"
+  },
+  {
+    "from": "/de/projects-2/",
+    "to": "/de/arbeiten/"
+  },
+  {
+    "from": "/projects-2/",
+    "to": "/de/arbeiten/"
+  },
+  {
+    "from": "/en/imprint/",
+    "to": "/imprint/"
+  },
+  {
+    "from": "/de/imprint/",
+    "to": "/de/impressum/"
+  },
+  {
+    "from": "/imprint-2/",
+    "to": "/de/impressum/"
+  },
+  {
+    "from": "/en/privacy-policy/",
+    "to": "/privacy/"
+  },
+  {
+    "from": "/de/privacy-policy/",
+    "to": "/de/datenschutz/"
+  },
+  {
+    "from": "/en/home-2/",
+    "to": "/"
+  },
+  {
+    "from": "/en/home/",
+    "to": "/"
+  },
+  {
+    "from": "/home-2/",
+    "to": "/"
+  },
+  {
+    "from": "/de/home/",
+    "to": "/de/"
+  },
+  {
+    "from": "/de/home-2/",
+    "to": "/de/"
+  },
+  {
+    "from": "/en/about/",
+    "to": "/about/"
+  },
+  {
+    "from": "/en/contact/",
+    "to": "/about/#hello"
+  },
+  {
+    "from": "/en/projects/valerion-directors-journey/",
+    "to": "/work/valerion-a-directors-journey/"
+  },
+  {
+    "from": "/de/projects-2/valerion-directors-journey/",
+    "to": "/de/arbeiten/valerion-a-directors-journey/"
+  },
+  {
+    "from": "/projects-2/valerion-directors-journey/",
+    "to": "/de/arbeiten/valerion-a-directors-journey/"
+  },
+  {
+    "from": "/en/projects/mimosa-collection/",
+    "to": "/work/mimosa-sylt/"
+  },
+  {
+    "from": "/de/projects-2/mimosa-collection/",
+    "to": "/de/arbeiten/mimosa-sylt/"
+  },
+  {
+    "from": "/projects-2/mimosa-collection/",
+    "to": "/de/arbeiten/mimosa-sylt/"
+  },
+  {
+    "from": "/en/projects/kangaroos/",
+    "to": "/work/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/de/projects-2/kangaroos/",
+    "to": "/de/arbeiten/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/projects-2/kangaroos/",
+    "to": "/de/arbeiten/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/en/projects/kangaroos-what-moves-you/",
+    "to": "/work/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/projects/kangaroos-what-moves-you/",
+    "to": "/work/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/de/projects-2/kangaroos-what-moves-you/",
+    "to": "/de/arbeiten/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/projects-2/kangaroos-what-moves-you/",
+    "to": "/de/arbeiten/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/en/projects/kangaroos-what-moves-you-2/",
+    "to": "/work/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/projects/kangaroos-what-moves-you-2/",
+    "to": "/work/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/de/projects-2/kangaroos-what-moves-you-2/",
+    "to": "/de/arbeiten/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/projects-2/kangaroos-what-moves-you-2/",
+    "to": "/de/arbeiten/kangaroos-what-moves-you/"
+  },
+  {
+    "from": "/en/projects/hoka-bondi-9/",
+    "to": "/work/hoka-bondi-9/"
+  },
+  {
+    "from": "/de/projects-2/hoka-bondi-9/",
+    "to": "/de/arbeiten/hoka-bondi-9/"
+  },
+  {
+    "from": "/en/projects/eynvas-out-of-time/",
+    "to": "/work/eyn-vas-out-of-time/"
+  },
+  {
+    "from": "/de/projects-2/eynvas-out-of-time/",
+    "to": "/de/arbeiten/eyn-vas-out-of-time/"
+  },
+  {
+    "from": "/projects-2/eynvas-out-of-time/",
+    "to": "/de/arbeiten/eyn-vas-out-of-time/"
+  },
+  {
+    "from": "/en/projects/space-time-architects-brand-film/",
+    "to": "/work/space-time-architects/"
+  },
+  {
+    "from": "/de/projects-2/space-time-architects-brand-film/",
+    "to": "/de/arbeiten/space-time-architects/"
+  },
+  {
+    "from": "/projects-2/space-time-architects-brand-film/",
+    "to": "/de/arbeiten/space-time-architects/"
+  },
+  {
+    "from": "/en/projects/radisson-collection/",
+    "to": "/work/radisson-meet-me-at-our-spot/"
+  },
+  {
+    "from": "/projects/radisson-collection/",
+    "to": "/work/radisson-meet-me-at-our-spot/"
+  },
+  {
+    "from": "/de/projects-2/radisson-collection/",
+    "to": "/de/arbeiten/radisson-meet-me-at-our-spot/"
+  },
+  {
+    "from": "/projects-2/radisson-collection/",
+    "to": "/de/arbeiten/radisson-meet-me-at-our-spot/"
+  },
+  {
+    "from": "/en/projects/navimow/",
+    "to": "/work/navimow/"
+  },
+  {
+    "from": "/projects/navimow/",
+    "to": "/work/navimow/"
+  },
+  {
+    "from": "/de/projects-2/navimow/",
+    "to": "/de/arbeiten/navimow/"
+  },
+  {
+    "from": "/projects-2/navimow/",
+    "to": "/de/arbeiten/navimow/"
+  },
+  {
+    "from": "/en/projects/roborock/",
+    "to": "/work/roborock/"
+  },
+  {
+    "from": "/projects/roborock/",
+    "to": "/work/roborock/"
+  },
+  {
+    "from": "/de/projects-2/roborock/",
+    "to": "/de/arbeiten/roborock/"
+  },
+  {
+    "from": "/projects-2/roborock/",
+    "to": "/de/arbeiten/roborock/"
+  },
+  {
+    "from": "/en/projects/siz-fashion/",
+    "to": "/work/"
+  },
+  {
+    "from": "/de/projects-2/siz-fashion/",
+    "to": "/de/arbeiten/"
+  },
+  {
+    "from": "/en/projects/sample-template-vertical-video/",
+    "to": "/work/"
+  },
+  {
+    "from": "/projects/sample-template-vertical-video/",
+    "to": "/work/"
+  },
+  {
+    "from": "/de/projects-2/sample-template-vertical-video/",
+    "to": "/de/arbeiten/"
+  },
+  {
+    "from": "/projects-2/sample-template-vertical-video/",
+    "to": "/de/arbeiten/"
   }
 ]
